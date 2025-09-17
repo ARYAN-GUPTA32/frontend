@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annimation</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: beige;
+            border: 5px solid black;
+            /* overflow: auto; */
+        }
+        .box{
+            width: 350px;
+            height: 100px;
+            background-color: blue;
+            border-radius: 5px;
+            margin: 10px;
+            border: solid red 2px;
+            position: relative;
+            
+            animation-name: rightmovement;
+            /* animation-duration: 5s;
+            animation-iteration-count: 1S;
+            animation-delay: 1s;
+            animation-timing-function: linear ; */
+            /* animation-timing-function: cubic-bezier(0.61, 0.06, 0.18, 0.73); */
+            /* animation-direction: alternate; */
+            /* animation-fill-mode: forwards last tak chal and klast me ruk gaya ; */
+            /* animation-fill-mode: backwards; */
+            /* @keyframes duration | easing-function | delay |
+            iteration-count | direction | fill-mode | play-state | name */
+            animation: 5s linear 1s infinite alternate none running rightmovement;
+        }
+        @keyframes rightmovement {
+            from{
+                top:0px;
+                left:0px;
+
+            }
+            to{
+                top: 0px;
+                left: 1200px;
+
+            }
+
+            
+        }
+        #box2{
+           width: 350px;
+            height: 100px;
+            background-color: blue;
+            border-radius: 5px;
+            margin: 10px;
+            border: solid red 2px;
+            position: relative;  
+            animation: 5s linear 1s infinite alternate none running leftmovement;
+        }
+        @keyframes leftmovement {
+            from{
+                top:650px;
+                left:1350px;
+
+            }
+            to{
+                top: 650px;
+                left: 0px;
+
+            }
+        }
+        #circle{
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            border-radius: 50px;
+            margin: 10px;
+            border: solid red 2px;
+            position: relative;  
+            top: 170px;
+            left: 1000px;
+            animation: 10s ease-in-out 0s infinite alternate-reverse none running circlemovement;
+
+        }
+         @keyframes circlemovement {
+            0%{
+                top: 1%;
+                left: 5%;
+            }
+            30%{
+                top: 5%;
+                left: 90%;
+
+            }
+            60%{
+                top: 60%;
+                left: 10%;
+
+            }
+            100%{
+                top: 55%;
+                left: 80%;
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+        </div>
+        <div id="box2">
+
+        </div>
+        <div id="circle">
+
+        </div>
+
+    </div>
+    
+</body>
+</html>

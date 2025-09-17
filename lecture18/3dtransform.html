@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3-D transform</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            height: 100%;
+            width: 100%;
+        }
+        .container{
+            background-color: rgb(199, 134, 134);
+            padding: 2rem;
+            /* display: flex; */
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            row-gap: 2rem;
+            /* flex-direction: row; */
+        }
+        .item{
+            height: 150px;
+            width: 150px;
+            border: 2px solid black;
+            background-color: rgb(108, 112, 111);
+        }
+        #one:hover{
+            transform: rotateX(45deg);
+        }
+        #two:hover{
+            transform: rotateY(45deg);
+        }
+        #three:hover{
+            transform: RotateZ(45deg);
+        }
+        #four:hover{
+            transform: translateX(100px);
+        }
+        #five:hover{
+            transform: TranslateY(100px);
+        }
+        #six:hover{
+            transform:perspective(300px) translateZ(100px);
+        }
+        #seven:hover{
+            transform: scaleX(1.5);
+        }
+        #eight:hover{
+            transform: scaleY(1.5);
+        }
+        #eight:hover{
+            transform: skewX(30deg);
+        }
+        #nine:hover{
+            transform:perspective(300px) scaleZ(5) rotateY(30deg);
+        }
+        #tenth:hover{
+            transform:   scaleX(1.5)  ;
+        }
+
+    </style>
+</head>
+<body>
+        <div class="container">
+            <div class="item" id="one">RotateX</div>
+            <div class="item" id="two">RotateY</div>
+            <div class="item" id="three">RotateZ</div>
+            <div class="item" id="four">TranslateX</div>
+            <div class="item" id="five">TranslateY</div>
+            <div class="item" id="six">TranslateZ</div>
+            <div class="item" id="seven">ScaleX</div>
+            <div class="item" id="eight">ScaleY</div>
+            <div class="item" id="nine">ScaleZ</div>
+            <div class="item" id="tenth">all</div>
+        </div>  
+</body>
+</html>

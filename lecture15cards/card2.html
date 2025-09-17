@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>second card</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            width: 100vw;
+            background-color: #D69AB4;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            background-color: white;
+            border: solid 2px black;
+            height: 40rem;
+            width: 20rem;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* padding: 10px; */
+            gap: 20px;
+        }
+        img{
+            height: 30%;
+            width: 101%;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        .textbox{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            /* padding:20px ; */
+            width: 70%;
+            text-align: center;
+        }
+        .amount{
+            display: flex;
+            width:80%;
+            /* border: 2px solid brown; */
+            height: 10%;
+            background-color: #1AA1C9;
+            border-radius: 10px;
+        }
+        /* .payment{
+            width: 80%;
+            height: 7%;
+            background-color:#12125C;
+            color: white;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: small;
+        } */
+        #b1{
+            width: 80%;
+            height: 7%;
+            border-radius: 5px;
+            background-color: #080838;
+            color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+        }
+        .cancel a{
+            text-decoration: none;
+            color: rgba(46,46,43);
+            font-weight: 500;
+        }
+        .amount{
+            display: flex;
+            flex-direction: row;
+            width: 80%;
+            height: 7%;
+            border: 2px solid brown;
+            justify-content: space-between;
+            padding: 1px;
+            margin: 5px;
+        }
+        .left{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between  ;
+            align-items : center;
+            gap: 8px;
+            margin: 6px;
+            margin-top: 8px;
+        }
+        .left img{
+            width: 2rem;
+            height: 2rem;
+            border-radius: 6px;
+        }
+        .plan{
+            font-size: small;
+        }
+        .right{
+            margin: auto;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="card2.jpg" alt="">
+            <div class="textbox">
+                <h2>Order Summary</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipis Qui blanditiis qadfjhfuegfeabffhvb  uwbjw ,jbfriw vwebhwbibweh  bewbvwev bwd webbviuwe  wdubwe  ibvwev  dshbjdhjbv
+
+            </div>
+            <div class="amount">
+                <div class="left">
+                    <div class="img">
+                        <img src="m.png" alt="" >
+
+                    </div>
+                    <div class="plan">
+                        <p>Annual plan</p>
+                        <p>$99.9/year</p>
+                        
+                    </div>
+                    
+
+                </div>
+                <div class="right">
+                    <a href="#">Change</a>    
+
+                </div>
+
+            </div>
+            <!-- <div class="payment">
+                <p>proceed to payment</p>
+            </div> -->
+            <button id="b1">
+                proceed to payment
+            </button>
+            <div class="cancel">
+                <a href="#">Cancel Order</a>
+
+            </div>
+            
+
+        </div>
+
+    </div>
+    
+</body>
+</html>

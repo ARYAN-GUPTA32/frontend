@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid template areas </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100%;
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: grid;
+            gap: 1rem;
+            background-color: rgb(172, 119, 55);
+            padding: 2rem;
+
+            
+            grid-template-areas: 
+            "header header header"
+            "Sidebar Content1 Content1"
+            "Sidebar Content2 Content3"
+            "footer footer footer"
+            ;
+        }
+        .item{
+            background-color: rgb(88, 88, 211);
+            border: 2px solid black;
+            padding: 1rem;
+            color: white;
+        }
+        #header{
+            grid-area: header;
+        }
+        #SideBar{
+            grid-area: Sidebar;   
+        }
+        #Content1{
+            grid-area: Content1;
+        }
+        #Content2{
+            grid-area: Content2;
+        }
+        #Content3{
+            grid-area: Content3;
+        }
+        #footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item" id="header">Header</div>
+        <div class="item" id="SideBar">SideBar</div>
+        <div class="item" id="Content1">Content1</div>
+        <div class="item" id="Content2">Content2</div>
+        <div class="item" id="Content3">Content3</div>
+        <div class="item" id="footer">Footer</div>
+        <!-- <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        <div class="item">J</div>
+        <div class="item">K</div>
+        <div class="item">L</div> -->
+    </div>
+</body>
+</html>

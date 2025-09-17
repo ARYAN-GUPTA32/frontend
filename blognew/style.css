@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    max-width: 66vw;
+    /* height: 100vh; */
+    /* height: 50vh; */
+    padding: 2rem 1rem;
+    margin: 0 auto;   
+    /* background-color: aqua; */
+}
+/* .card_main_con_heading{
+    text-decoration: none;
+} */
+a{
+    text-decoration: none   ;
+}
+.header{
+    margin-bottom: 2.8rem;    
+}
+.heading_title{
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 2rem;
+    
+}
+.para_heading{
+    
+    text-align: center;
+    max-width: 560px;
+    color: rgb(72, 68, 68);
+    margin: 0 auto;
+}
+.main{
+    display: grid;
+    gap: 1.5rem;
+    /* grid-template-columns: repeat(4,1fr); this is in the case when we do not apply media query */
+    /* grid-template-columns: repeat(1,1fr); */
+    grid-template-columns: repeat(auto-fit,minmax(360px,400px));
+    justify-content: center;
+}
+/* @media (min-width:1036px){
+    .main{
+      grid-template-columns: repeat(2,1fr);  
+    }
+}
+@media (min-width:1500px){
+    .main{
+      grid-template-columns: repeat(3,1fr);  
+    }
+}
+@media (min-width:1977px){
+    .main{
+      grid-template-columns: repeat(4,1fr);  
+    }
+} */
+
+.cardcontainer{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    /* border-radius: 1rem;     */
+    border-radius: 8px;
+    overflow: hidden;
+}
+.card_image{
+    position: relative;
+    overflow: hidden;
+    height: 11rem;
+}
+@media(min-width:760px){
+    .card_image{
+        height: 16rex;
+    }
+}
+.cardimage{
+    object-fit: cover;
+    object-position: center;
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+.card_main_content{
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.cardcontainer:hover .cardimage{
+    transform: scale(1.2);
+    transition-duration: 200ms;
+}
+.card_main_con_heading{
+    font-size: medium;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    font-weight: 800;
+    color: black;
+    line-height: 1.5rem;
+}
+.anchormain:hover .card_main_con_heading{
+    color: blue;
+}
+.cardfooter{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.5rem;
+    align-items: flex-end;
+}
+.author1{
+    height:50px;
+    border-radius:50%;
+    border: 1px solid black;
+    background-color: rgb(115, 98, 98);
+
+}
+.authordescri{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.author_infocontainer{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.pagal{
+    color: blue;
+}
+.author_date{
+    /* background-color: rgb(118, 100, 100); */
+    color: brown;
+}
+.cardtagconatiner{
+    border: 1px solid black;
+    font-size: 1rem;
+    border-radius: 1px;
+    /* margin-left : 2rem; */
+    padding: 0.5rem 1rem;
+
+
+}
